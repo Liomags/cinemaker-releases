@@ -1,0 +1,10 @@
+{
+ "version": "0.11.0",
+ "pub_date": "2027-01-02T15:40:59.274Z",
+ "platforms": {
+  "darwin-aarch64": {
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcEVYbHlnOUR5dmsvNlJmWGNjUTE0WGxaNGIyc1J0Zmw5ZFplcDQ4dldIZXQ0Z0JZajhQeU1uL0luVkhGczhiMlhSZm9PVHlCNitLNFBoV3hWb1RBeGg3WkY1TFpjTHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA0NDU5CWZpbGU6Q2luZU1ha2VyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjExLjAKTkNMMU5CcTR1M1FNNVFETnJqeERid051NFlTU1hwczN1U1ZuWExoSlpCenlOZ1VmMzh1Sko1NUpCZXF6aTBXRzYyMVRNQWcyczFTYllOVndDM1REQmc9PQo=",
+   "url": "https://raw.githubusercontent.com/Liomags/cinemaker-releases/main/CineMaker_0.11.0.app.tar.gz"
+  }
+ }
+}
